@@ -170,4 +170,6 @@ https://www.youtube.com/watch?v=Rs75iYmbSrI
 [Programación Orientada a Objetos Actividad 6_2026-2S.pdf](https://github.com/user-attachments/files/35358709/Programacion.Orientada.a.Objetos.Actividad.6_2026-2S.pdf)
 
 
+# Clases, Excepciones y Tkinter(Interfaz grafica)
+[Ejercicios de Python con Interfaz Gráfica.pdf](https://github.com/user-attachments/files/35830335/Ejercicios.de.Python.con.Interfaz.Grafica.pdf)
 
