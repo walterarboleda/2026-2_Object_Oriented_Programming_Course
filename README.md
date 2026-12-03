@@ -173,3 +173,9 @@ https://www.youtube.com/watch?v=Rs75iYmbSrI
 # Clases, Excepciones y Tkinter(Interfaz grafica)
 [Ejercicios de Python con Interfaz Gráfica.pdf](https://github.com/user-attachments/files/35830335/Ejercicios.de.Python.con.Interfaz.Grafica.pdf)
 
+
+[Ejercicios de Python con Interfaz Gráfica.docx](https://github.com/user-attachments/files/35833603/Ejercicios.de.Python.con.Interfaz.Grafica.docx)
+
+
+
+
